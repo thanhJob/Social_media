@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "646739163600",
+    "project_id": "social-media-1af07",
+    "storage_bucket": "social-media-1af07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:646739163600:android:97565c2aed708b3c1ee1d5",
+        "android_client_info": {
+          "package_name": "com.example.social_media"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5iJ6bxezqghb9NOreiFbfk_CUU2mqHkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
